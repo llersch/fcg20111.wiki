@@ -22,7 +22,7 @@ Four types of cameras are implemented: first person, orthographic, third person 
 The plane has three basic movements (Yaw, Pitch and Roll) and can accelerate and decelerate.
 
 ## Screenshots
-| <img src="http://www.inf.ufrgs.br/~lslersch/lib/exe/fetch.php?t=1409768090&w=498&h=500&tok=8b675e&media=fs_screenshot001.jpg" height="220" width="220">        | <img src="http://www.inf.ufrgs.br/~lslersch/lib/exe/fetch.php?t=1409768091&w=499&h=500&tok=c819c7&media=fs_screenshot002.jpg" height="220" width="220">           | <img src="http://www.inf.ufrgs.br/~lslersch/lib/exe/fetch.php?t=1409768091&w=500&h=500&tok=1d7879&media=fs_screenshot003.jpg" height="220" width="220">  |
+| <img src="http://www.inf.ufrgs.br/~lslersch/lib/exe/fetch.php?t=1409768090&w=498&h=500&tok=8b675e&media=fs_screenshot001.jpg" height="200" width="200">        | <img src="http://www.inf.ufrgs.br/~lslersch/lib/exe/fetch.php?t=1409768091&w=499&h=500&tok=c819c7&media=fs_screenshot002.jpg" height="200" width="200">           | <img src="http://www.inf.ufrgs.br/~lslersch/lib/exe/fetch.php?t=1409768091&w=500&h=500&tok=1d7879&media=fs_screenshot003.jpg" height="200" width="200">  |
 | -------------------- | -------------------- | -------------------------- |
 | First person camera. | Third person camera. | View of plane in scenario. |
 
