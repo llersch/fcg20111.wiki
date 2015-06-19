@@ -6,7 +6,6 @@ This is the project for the course "Foundations of Computer Graphics" at [Instit
 |:------------|:-----------------------------------|
 | **Semester:** | 2011/1 |
 | **Professor:** |  [Marcelo Walter](http://www.inf.ufrgs.br/index.php?option=com_content&view=article&id=515&catid=39%3Acorpo-docente&Itemid=81), [Carla Freitas](http://inf.ufrgs.br/index.php?option=com_content&view=article&id=67%3Acarla-maria-dal-sasso-freitas&catid=39%3Acorpo-docente&Itemid=81) |
-
 | **Students:** | Éderson Vieira, [Lucas Lersch](http://www.inf.ufrgs.br/~lslersch/) |
 
 ## Description
