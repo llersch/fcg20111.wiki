@@ -1,14 +1,13 @@
-## Context
+# Context #
 
 This is the project for the course "Foundations of Computer Graphics" at [Instituto de Informática](http://www.inf.ufrgs.br), [UFRGS](http://www.ufrgs.br/ufrgs/inicial), Brazil.
 
-**Course:** INF01047 - Foundations of Computer Graphics
+| **Course:** | INF01047 - Foundations of Computer Graphics |
+|:------------|:-----------------------------------|
+| **Semester:** | 2011/1 |
+| **Professor:** |  [Marcelo Walter](http://www.inf.ufrgs.br/index.php?option=com_content&view=article&id=515&catid=39%3Acorpo-docente&Itemid=81), [Carla Freitas](http://inf.ufrgs.br/index.php?option=com_content&view=article&id=67%3Acarla-maria-dal-sasso-freitas&catid=39%3Acorpo-docente&Itemid=81) |
 
-**Semester:** 2011/1
-
-**Professors:** [Marcelo Walter](http://www.inf.ufrgs.br/index.php?option=com_content&view=article&id=515&catid=39%3Acorpo-docente&Itemid=81), [Carla Freitas](http://inf.ufrgs.br/index.php?option=com_content&view=article&id=67%3Acarla-maria-dal-sasso-freitas&catid=39%3Acorpo-docente&Itemid=81)
-
-**Students:** Éderson Vieira, [Lucas Lersch](http://www.inf.ufrgs.br/~lslersch/) 
+| **Students:** | Éderson Vieira, [Lucas Lersch](http://www.inf.ufrgs.br/~lslersch/) |
 
 ## Description
 This project was developed in the C programming language, using tools offered by the OpenGL API. Employing these tools, we used illumination, textures and geometric objects. We imported objects and models using the GLM library. We got the objects and models from the Google 3D Warehouse (Google SketchUp) in the Collada format and they were converted for the .obj format using 3D Studio Max.
