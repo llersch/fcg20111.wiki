@@ -19,13 +19,15 @@ Four types of cameras are implemented: first person, orthographic, third person 
 
 The plane has three basic movements (Yaw, Pitch and Roll) and can accelerate and decelerate.
 
+
+
 # Screenshots #
-| <img src="http://www.inf.ufrgs.br/~lslersch/lib/exe/fetch.php?t=1409768090&w=498&h=500&tok=8b675e&media=fs_screenshot001.jpg" height="200" width="200">        | <img src="http://www.inf.ufrgs.br/~lslersch/lib/exe/fetch.php?t=1409768091&w=499&h=500&tok=c819c7&media=fs_screenshot002.jpg" height="200" width="200">           | <img src="http://www.inf.ufrgs.br/~lslersch/lib/exe/fetch.php?t=1409768091&w=500&h=500&tok=1d7879&media=fs_screenshot003.jpg" height="200" width="200">  |
+| <img src="https://user-images.githubusercontent.com/7251387/55957566-f21e4380-5c66-11e9-8741-4dfd049715eb.jpg" height="200" width="200">        | <img src="https://user-images.githubusercontent.com/7251387/55957618-0e21e500-5c67-11e9-94f2-a870c8c7161b.jpg" height="200" width="200">           | <img src="https://user-images.githubusercontent.com/7251387/55957634-17ab4d00-5c67-11e9-845d-437ec2a082e6.jpg" height="200" width="200">  |
 | -------------------- | -------------------- | -------------------------- |
 | First person camera. | Third person camera. | View of plane in scenario. |
 
 # Commands #
-<img src="http://www.inf.ufrgs.br/~lslersch/lib/exe/fetch.php?t=1409768090&w=500&h=330&tok=db5082&media=airplane_movs.png">
+<img src="https://user-images.githubusercontent.com/7251387/55957805-78d32080-5c67-11e9-9eb6-f813d10943d7.png" height="250" width="383">
 
 **Airplane Controls:**
 
